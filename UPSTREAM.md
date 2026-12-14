@@ -1,6 +1,6 @@
 # Upstream MS365 MCP
 
-The distribution installs the exact upstream `@softeria/ms-365-mcp-server` 0.200.0 package. No upstream source is patched.
+The distribution installs the exact upstream `@softeria/ms-365-mcp-server` 0.202.0 package. No upstream source is patched.
 
 The existing attachment extension supplies `save-mail-attachment`, `promote-mail-attachment` and `cleanup-mail-attachment`. It keeps binary payloads server-side and returns metadata and SHA-256. It preserves the configured tool allowlist, file and size checks, temporary TTL, and explicit promotion into existing document owners.
 
@@ -9,7 +9,7 @@ The existing attachment extension supplies `save-mail-attachment`, `promote-mail
 {
   "schema_version": 1,
   "upstream": "Softeria/ms-365-mcp-server",
-  "baseline": "@softeria/ms-365-mcp-server 0.200.0",
+  "baseline": "@softeria/ms-365-mcp-server 0.202.0",
   "patches": [
     {
       "id": "MS365-D01",
